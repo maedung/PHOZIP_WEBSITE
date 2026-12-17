@@ -6,19 +6,19 @@ A Django-based website project for **PHO ZIP**, featuring restaurant information
 ## Website Preview
 
 ### Home
-![PHO ZIP Homepage](screenshots/index.png)
+![PHO ZIP Homepage](index.png)
 
 ### Day Menu
-![PHO ZIP Day Menu](screenshots/daymenu.png)
+![PHO ZIP Day Menu](daymenu.png)
 
 ### Night Menu
-![PHO ZIP Night Menu](screenshots/nightmenu.png)
+![PHO ZIP Night Menu](nightmenu.png)
 
 ### Drink Menu
-![PHO ZIP Drink Menu](screenshots/drinkmenu.png)
+![PHO ZIP Drink Menu](drinkmenu.png)
 
 ### Contact
-![PHO ZIP Contact Page](screenshots/contact.png)
+![PHO ZIP Contact Page](contact.png)
 
 ## Pages
 
